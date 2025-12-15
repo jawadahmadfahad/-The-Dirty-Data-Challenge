@@ -1,0 +1,13 @@
+claim_id,status,amount
+001,Paid,$150.00
+002,Denied,$2,300.50
+003,REJECTED,1500
+004,paid,$500.00
+005,rejected,"$3,450.75"
+006,Approved,$1,200.00
+007,denied,Error
+008,DENIED,"$4,567.89"
+009,Paid,N/A
+010,REJECTED,$750.50
+011,denied,"2,100.00"
+012,Approved,$850.25
